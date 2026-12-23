@@ -60,7 +60,7 @@ Every project has a <kbd>&nbsp;View more&nbsp;</kbd> button that shows how it wo
 
 **Running at the plant today.** The campus runs on solar panels, batteries, a wind turbine, the grid and a diesel generator. We built the control room screen that brings them all together, as a live diagram and as a 3D model of the campus.
 
-<a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://deeghayu.netlify.app/work/rajarata-microgrid"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 3 pictures, how it works, my part</summary>
@@ -90,7 +90,7 @@ Every project has a <kbd>&nbsp;View more&nbsp;</kbd> button that shows how it wo
 
 **Running, but it only gives advice.** Every 15 minutes it looks 48 hours ahead: how much sun there will be, how much power the campus will need, and what happens if the grid goes down. Then it plans the next six hours and tells the operator why.
 
-<a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://deeghayu.netlify.app/work/ai-energy-manager"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 2 pictures, how it works, my part</summary>
@@ -104,9 +104,9 @@ Every project has a <kbd>&nbsp;View more&nbsp;</kbd> button that shows how it wo
 <li>A mathematical solver looks for the plan with the lowest expected cost. It never cuts off critical equipment.</li>
 <li>The operator sees each step with its reason. Any switch would first have to pass 17 checks.</li>
 </ol>
-<p><b>Machine learning.</b> A model trains every night on the data of the plant. It has to beat the simple forecast on five of seven check days before we use it. On 10 December 2026 it won one day for demand and four for solar, so it stays out for now.</p>
+<p><b>Machine learning.</b> A model trains once a day on the data of the plant. It has to beat the simple forecast on five of seven check days before we use it. On 10 December 2026 it won one day for demand and four for solar, so it stays out for now.</p>
 <p><b>My part.</b> I led the project and am the main author. AI coding agents wrote much of the code under my direction, and teammates reviewed it.</p>
-<p><b>Where it stands.</b> Live in Advisory mode, and a lock in the code blocks every AI command. We have compared two days of forecasts with what really happened. For the next hour, the solar forecast was clearly better than copying yesterday, and about level with repeating the last reading. For the ordinary demand of the campus, copying yesterday still did better. No saving has been measured yet.</p>
+<p><b>Where it stands.</b> Live in Advisory mode, and a lock in the code blocks every AI command. The scores here are from two days, 8 and 9 December 2026. For the next hour, the solar forecast was clearly better than copying yesterday, and about level with repeating the last reading. For the ordinary demand of the campus, copying yesterday still did better. No saving has been measured yet.</p>
 <p><sub><b>Built with:</b> Python · FastAPI · LightGBM · pvlib · HiGHS solver · P10, P50 and P90 forecasts · signed plans (Ed25519) · TypeScript</sub></p>
 <table align="left"><tr><td width="376"><img src="assets/gallery/energy-cycle.webp" width="376" alt="Diagram of one cycle: plant readings, data check, forecast, power-cut scenarios, planner, 17 checks, advice on screen, with a lock before the plant"><br><sub>One cycle of the energy manager, every 15 minutes. Simplified drawing.</sub></td></tr></table>
 <table align="left"><tr><td width="376"><img src="assets/gallery/energy-plan.webp" width="376" alt="Plan page in Advisory mode above a chart of expected solar, battery, grid import and load"><br><sub>The plan page at the real plant. It says itself that it switches nothing.</sub></td></tr></table>
@@ -116,7 +116,7 @@ Every project has a <kbd>&nbsp;View more&nbsp;</kbd> button that shows how it wo
 <table>
 <tr><td width="900"><b>EV charger load balancing</b> · Research<br>
 Aims to help simple car chargers share the power a building has left, using one energy meter.<br>
-<a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://deeghayu.netlify.app/work/ev-charger-load-balancing"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 drawing, how it works</summary>
 <br>
@@ -128,7 +128,7 @@ Aims to help simple car chargers share the power a building has left, using one 
 </details></td></tr>
 <tr><td width="900"><b>Oversight</b> · In progress<br>
 An award-winning energy platform that Syntax Genie, a company in the same group as Alta Vision, has been building since 2022. I have led it since October 2026.<br>
-<a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://deeghayu.netlify.app/work/oversight"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 drawing, how it works</summary>
 <br>
@@ -140,7 +140,7 @@ An award-winning energy platform that Syntax Genie, a company in the same group 
 </details></td></tr>
 <tr><td width="900"><b>Energy meter dashboard</b> · Working system<br>
 Shows homes and apartments how much electricity they use, and costs almost nothing to run at today's size.<br>
-<a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://deeghayu.netlify.app/work/energy-meter-dashboard"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 drawing, how it works</summary>
 <br>
@@ -152,7 +152,7 @@ Shows homes and apartments how much electricity they use, and costs almost nothi
 </details></td></tr>
 <tr><td width="900"><b>Solar plant SCADA</b> · Started in 2025<br>
 Live monitoring for solar sites, from a 25 kW office system to a 2 MW plant. The Rajarata software grew out of it.<br>
-<a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://deeghayu.netlify.app/work/solar-scada"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 drawing, how it works</summary>
 <br>
@@ -169,11 +169,11 @@ Live monitoring for solar sites, from a 25 kW office system to a 2 MW plant. The
 <table align="left"><tr><td width="392" valign="top"><img src="assets/camera-safety.webp" width="392" alt="Workers in a photo outlined by the software, each with the protective equipment it found"><br><sub>Test photo: US Department of Labor, public domain. One picture can fool the software: the man on the far right does wear a helmet. That is why it takes many looks before it decides.</sub>
 <h3>PPE and camera safety platform</h3>
 <p>Uses the cameras a site already has to check that people wear the right safety gear, such as helmets and vests (PPE, personal protective equipment). Everything runs on one server inside the site, with no cloud. It has grown into a shared base for 14 apps, coconut counting among them. The first version, for an industrial manufacturer overseas, is built and waiting for its acceptance test.</p>
-<p><a href="https://sgx-ppe.netlify.app/"><kbd>&nbsp;Product page&nbsp;</kbd></a> <a href="https://sgx-ppe.netlify.app/demo"><kbd>&nbsp;Live demo&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a></p></td></tr></table>
+<p><a href="https://sgx-ppe.netlify.app/"><kbd>&nbsp;Product page&nbsp;</kbd></a> <a href="https://sgx-ppe.netlify.app/demo"><kbd>&nbsp;Live demo&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/ppe-safety-platform"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a></p></td></tr></table>
 <table align="left"><tr><td width="392" valign="top"><img src="assets/coconut-counting.webp" width="392" alt="Conveyor counting screen with boxes around items and a count line, sample data"><br><sub>Demo screen with sample data and other products.</sub>
 <h3>Coconut counting on live conveyors</h3>
 <p>Counts each coconut on a moving belt once and shows the total on the operator's touchscreen. Live at a coconut exporter in Sri Lanka since December 2026. On two recorded clips from an earlier project it counted 153 of 155 and 854 of 857. A second line, with control of the conveyor itself, is being planned.</p>
-<p><a href="https://sgx-ppe.netlify.app/demo?page=conveyor"><kbd>&nbsp;Live demo&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a></p></td></tr></table>
+<p><a href="https://sgx-ppe.netlify.app/demo?page=conveyor"><kbd>&nbsp;Live demo&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/coconut-counting"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a></p></td></tr></table>
 <br clear="both">
 
 <details>
@@ -231,11 +231,11 @@ Live monitoring for solar sites, from a 25 kW office system to a 2 MW plant. The
 <table align="left"><tr><td width="392" valign="top"><img src="assets/nn-auto-car.webp" width="392" alt="Driving simulator: a blue car with five distance beams on a real Sri Lankan road map"><br><sub>The simulator, running in a browser.</sub>
 <h3>NN-Auto-Car, my master's capstone</h3>
 <p>A small neural network learns to drive on a map of 231 km of real Sri Lankan roads, right in your browser. I trained it with a genetic algorithm (GA): many drivers try, the best ones are mixed and changed a little, and the next generation begins. On 40 starting points it had never seen, my improved GA drove 1,051 m on average, twice as far as my first version (514 m). A well-tuned rule-based driver reached 1,009 m, so I call it a tie.</p>
-<p><a href="https://auto-car-demo.netlify.app/"><kbd>&nbsp;Live demo&nbsp;</kbd></a> <a href="https://github.com/DeegayuA/NN-Auto-Car_simulator"><kbd>&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/DeegayuA/NN-Auto-Car_simulator/blob/main/reports/final-report-ieee.pdf"><kbd>&nbsp;Report (PDF)&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a></p></td></tr></table>
+<p><a href="https://auto-car-demo.netlify.app/"><kbd>&nbsp;Live demo&nbsp;</kbd></a> <a href="https://github.com/DeegayuA/NN-Auto-Car_simulator"><kbd>&nbsp;Code&nbsp;</kbd></a> <a href="https://github.com/DeegayuA/NN-Auto-Car_simulator/blob/main/reports/final-report-ieee.pdf"><kbd>&nbsp;Report (PDF)&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/nn-auto-car"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a></p></td></tr></table>
 <table align="left"><tr><td width="392" valign="top"><img src="assets/fleet-flow.webp" width="392" alt="3D view of a truck yard with loading bays, demo data"><br><sub>Demo data. The gate, the weighbridge and the trucks are simulated.</sub>
 <h3>Fleet Flow</h3>
 <p><b>Live.</b> Shows a busy consumer goods site which truck is at which loading bay, and how long each bay stands empty. Cameras at ten bays read a code on every truck. I am the tech lead and project manager, and I looked after the site work too: cameras, network, on-site server and remote access. Another member of the team develops the software.</p>
-<p><a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a></p></td></tr></table>
+<p><a href="https://deeghayu.netlify.app/work/fleet-flow"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a></p></td></tr></table>
 <br clear="both">
 
 <details>
@@ -290,7 +290,7 @@ Live monitoring for solar sites, from a 25 kW office system to a 2 MW plant. The
 
 **In progress.** The Institution of Engineers Sri Lanka is the professional body for the country's engineers. I am the tech lead for its new website, mobile apps and member system. The idea is simple: one member, one account, whichever of the three they open.
 
-<a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://deeghayu.netlify.app/work/iesl-digital-platform"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> how we go about it, my part, where it stands</summary>
@@ -311,7 +311,7 @@ Live monitoring for solar sites, from a 25 kW office system to a 2 MW plant. The
 <table>
 <tr><td width="900"><b>Solar sales and service</b> · Live<br>
 Runs a solar business from the first phone call to the service visit, in Sri Lanka and the UK.<br>
-<a href="https://solar.altavision.lk"><kbd>&nbsp;Live site, sign-in needed&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://solar.altavision.lk"><kbd>&nbsp;Live site, sign-in needed&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/solar-operations"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 drawing, how it works</summary>
 <br>
@@ -323,7 +323,7 @@ Runs a solar business from the first phone call to the service visit, in Sri Lan
 </details></td></tr>
 <tr><td width="900"><b>ProjectHub</b> · Live<br>
 Tender projects and payments. Whoever starts a payment cannot be the one who confirms it.<br>
-<a href="https://power.altavision.lk"><kbd>&nbsp;Live site, sign-in needed&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://power.altavision.lk"><kbd>&nbsp;Live site, sign-in needed&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/projecthub"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 drawing, how it works</summary>
 <br>
@@ -335,7 +335,7 @@ Tender projects and payments. Whoever starts a payment cannot be the one who con
 </details></td></tr>
 <tr><td width="900"><b>Workforce attendance</b> · Live<br>
 Attendance, leave and rosters. One system can serve several organisations and keeps their data apart.<br>
-<a href="https://attendance.altavision.lk"><kbd>&nbsp;Live site, sign-in needed&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://attendance.altavision.lk"><kbd>&nbsp;Live site, sign-in needed&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/workforce-attendance"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 drawing, how it works</summary>
 <br>
@@ -347,7 +347,7 @@ Attendance, leave and rosters. One system can serve several organisations and ke
 </details></td></tr>
 <tr><td width="900"><b>AmpereArc factory system</b> · In progress<br>
 Purchasing, stock and quality checks for a factory that builds battery storage.<br>
-<a href="https://production.amperearc.com/"><kbd>&nbsp;Sign-in page&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://production.amperearc.com/"><kbd>&nbsp;Sign-in page&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/amperearc"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 picture, how it works</summary>
 <br>
@@ -365,7 +365,7 @@ Purchasing, stock and quality checks for a factory that builds battery storage.<
 <table>
 <tr><td width="900"><b>LogPup</b> · Live<br>
 The tool I made to run my own team: workload, sprints, and meeting notes in English and Sinhala.<br>
-<a href="https://log-pup.vercel.app/"><kbd>&nbsp;Live site, sign-in needed&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://log-pup.vercel.app/"><kbd>&nbsp;Live site, sign-in needed&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/logpup"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 picture, how it works</summary>
 <br>
@@ -377,7 +377,7 @@ The tool I made to run my own team: workload, sprints, and meeting notes in Engl
 </details></td></tr>
 <tr><td width="900"><b>AI development toolkit</b> · My own tools<br>
 Two tools I made so that AI agents work like a small team with a budget.<br>
-<a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://deeghayu.netlify.app/work/ai-dev-toolkit"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 drawing, how it works</summary>
 <br>
@@ -389,7 +389,7 @@ Two tools I made so that AI agents work like a small team with a budget.<br>
 </details></td></tr>
 <tr><td width="900"><b>Home servers, AI agents, robots and smart lights</b> · Hobby<br>
 At home I run a small server cluster, try out AI agents and build things with ESP32 boards.<br>
-<a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://deeghayu.netlify.app/work/home-server-cluster"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 drawing, how it works</summary>
 <br>
@@ -418,7 +418,7 @@ I have set up cameras, networks and smart homes at more than ten sites, a hospit
 <table>
 <tr><td width="900"><b>AmpereArc website and 3D-print prices</b> · Live<br>
 The public website of a battery maker, with a serial number check and price estimates for 3D prints.<br>
-<a href="https://amperearc.com"><kbd>&nbsp;Live site&nbsp;</kbd></a> <a href="https://amperearc.com/3d-printing"><kbd>&nbsp;Price a 3D print&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://amperearc.com"><kbd>&nbsp;Live site&nbsp;</kbd></a> <a href="https://amperearc.com/3d-printing"><kbd>&nbsp;Price a 3D print&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/amperearc-website"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 3 pictures, how it works</summary>
 <br>
@@ -431,7 +431,7 @@ The public website of a battery maker, with a serial number check and price esti
 </details></td></tr>
 <tr><td width="900"><b>Solar Battery Solucion</b> · Live<br>
 Spanish and English website for a battery brand in the Dominican Republic.<br>
-<a href="https://solarbatterysolucion.com"><kbd>&nbsp;Live site&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://solarbatterysolucion.com"><kbd>&nbsp;Live site&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/solar-battery-solucion"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 2 pictures, how it works</summary>
 <br>
@@ -448,7 +448,7 @@ Spanish and English website for a battery brand in the Dominican Republic.<br>
 <table>
 <tr><td width="900"><b>LifeSight</b> · 2025, master's team project<br>
 A website for people with low vision. Point a camera, ask a question, get an answer.<br>
-<a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://deeghayu.netlify.app/work/lifesight"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 picture, how it works</summary>
 <br>
@@ -460,7 +460,7 @@ A website for people with low vision. Point a camera, ask a question, get an ans
 </details></td></tr>
 <tr><td width="900"><b>GreenWing</b> · 2024, final-year team project<br>
 A weather station, and a camera that starts a water pump when it sees a plant.<br>
-<a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
+<a href="https://deeghayu.netlify.app/work/greenwing"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
 <details>
 <summary><kbd>&nbsp;View more&nbsp;</kbd> 1 picture, how it works</summary>
 <br>
@@ -585,11 +585,11 @@ A chance meeting at a railway station in Sri Lanka.<br>
 
 ## How I work
 
-- **AI writes a lot of the code. I decide what ships.** I write the specification and the acceptance tests, and nothing goes in without proof that it works. I also made a set of instructions for Claude Code, an AI program that writes code. It gives each task to the cheapest model that can do it well.
+- **AI writes a lot of the code. I decide what ships.** I write the specification and the acceptance tests, and nothing goes in without proof that it works. I also made a [set of instructions](https://deeghayu.netlify.app/work/ai-dev-toolkit) for Claude Code, an AI program that writes code. It gives each task to the cheapest model that can do it well.
 - **Mini PCs take the night shift.** My laptop can be closed while small Linux computers carry on with the AI coding work for each project. Long jobs finish while I sleep.
 - **I think about cost and downtime from the start.** The energy meter dashboard uses cloud services that cost money only when they are used. Systems at a plant keep working on the day the internet fails, and visitors from outside get a page that explains in plain words what happened.
 - **I like the hands-on part.** Software on a site only works if the cameras and the network do, so I set those up too.
-- **My hobby looks like my job.** At home I run a small server cluster and play with AI agents such as Hermes Agent and OpenClaw. I also build things with ESP32 boards and other IoT parts, from robots to smart lights.
+- **My hobby looks like my job.** At home I run a [small server cluster](https://deeghayu.netlify.app/work/home-server-cluster) and play with AI agents such as Hermes Agent and OpenClaw. I also build things with ESP32 boards and other IoT parts, from robots to smart lights.
 - **I enjoy teaching.** I was a visiting lecturer until October 2026 and a teaching assistant before that. Now I mentor interns at work.
 
 ## Background
