@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=600&height=48&lines=R%26D+Engineer+%40+Alta+Vision+PLC;Full-stack+%2B+AI%2FML+%2B+Embedded+IoT;Visiting+Lecturer+%7C+MSc+Data+Science+%26+AI;From+silicon+to+interface">
-  <img alt="R&amp;D Engineer @ Alta Vision PLC · Full-stack + AI/ML + Embedded IoT · Visiting Lecturer" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=0969DA&center=true&vCenter=true&width=600&height=48&lines=R%26D+Engineer+%40+Alta+Vision+PLC;Full-stack+%2B+AI%2FML+%2B+Embedded+IoT;Visiting+Lecturer+%7C+MSc+Data+Science+%26+AI;From+silicon+to+interface">
+  <img alt="R&amp;D Engineer @ Alta Vision PLC · Full-stack + AI/ML + Embedded IoT · Visiting Lecturer" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=0969DA&center=true&vCenter=true&width=600&height=48&lines=R%26D+Engineer+%40+Alta+Vision+PLC;Full-stack+%2B+AI%2FML+%2B+Embedded+IoT;Visiting+Lecturer;From+silicon+to+interface">
 </picture>
 
 # Deeghayu Suwahas Adhikari
