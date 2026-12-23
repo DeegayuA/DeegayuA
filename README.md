@@ -98,7 +98,7 @@ A website prototype is running. For the member system we first wrote down how IE
     <td width="50%" valign="top">
       <img src="assets/nn-auto-car.webp" width="100%" alt="Driving simulator: a blue car with five distance beams on a real Sri Lankan road map">
       <h3>NN-Auto-Car, my master's capstone</h3>
-      <p>A small neural network learns to drive on a map of 231 km of real Sri Lankan roads, right in your browser. No ML framework and no game engine, just JavaScript. I tested it on 40 starting points it had never seen. A well-tuned rule-based driver did just as well, and the report says so.</p>
+      <p>A small neural network learns to drive on a map of 231 km of real Sri Lankan roads, right in your browser. I trained it with a genetic algorithm (GA): many drivers try, the best ones are mixed and changed a little, and the next generation begins. No ML framework and no game engine, just JavaScript. On 40 starting points it had never seen, my improved GA doubled the distance, from 514 m to 1,051 m. A well-tuned rule-based driver reached 1,009 m.</p>
       <p><a href="https://auto-car-demo.netlify.app/">Try it</a> | <a href="https://github.com/DeegayuA/NN-Auto-Car_simulator">Code</a></p>
     </td>
     <td width="50%" valign="top">
@@ -128,7 +128,7 @@ A website prototype is running. For the member system we first wrote down how IE
 - **People do the switching.** The AI suggests, a person decides. Each suggested switch goes through 17 checks, and the part that could control the plant is still locked in the code.
 - **Build the base once.** PPE checks and coconut counting share the same cameras, detection and updates. Fleet Flow is moving onto it too, with its own screens.
 - **Put the server on site.** Counting, safety checks and plant control keep working when the internet does not, and nobody pays a monthly cloud bill for video.
-- **Admit it when the simple answer is as good.** My capstone driver only tied with a rule-based one. I would rather say that than hide it.
+- **Test it against the simple answer.** My capstone driver is a neural network trained with a genetic algorithm (GA). My improved GA doubled its distance, from 514 m to 1,051 m. A well-tuned rule-based driver reached 1,009 m, so I call that a tie. Trained for longer, the GA reached 1,216 m, which is promising.
 
 ## How I work
 
