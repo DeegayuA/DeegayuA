@@ -1,143 +1,143 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=600&height=48&lines=R%26D+Engineer+%40+Alta+Vision+PLC;Full-stack+%2B+AI%2FML+%2B+Embedded+IoT;Visiting+Lecturer+%7C+MSc+Data+Science+%26+AI;From+silicon+to+interface">
-  <img alt="R&amp;D Engineer @ Alta Vision PLC · Full-stack + AI/ML + Embedded IoT · Visiting Lecturer" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=0969DA&center=true&vCenter=true&width=600&height=48&lines=R%26D+Engineer+%40+Alta+Vision+PLC;Full-stack+%2B+AI%2FML+%2B+Embedded+IoT;Visiting+Lecturer;From+silicon+to+interface">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Deeghayu Adhikari, AI and industrial IoT tech lead. A line diagram of a microgrid: solar, batteries, wind, the grid and a standby generator feed three metered loads. Readings flow to an AI energy manager that forecasts 48 hours ahead. What comes back is advice only; people do the switching.">
 </picture>
 
-# Deeghayu Suwahas Adhikari
+I lead projects that connect factory and power-plant equipment to AI, and to screens people can trust. Controllers, meters and cameras go in at one end. Clear decisions come out at the other.
 
-**දීඝායු සුවහස් අධිකාරි**
+R&D engineer at Alta Vision PLC, Sri Lanka. Tech lead and architect on the systems below.
 
-Software + electronic engineer from Sri Lanka. I build AI-driven platforms, embedded IoT systems and production web products end to end.
+**[Portfolio](https://deeghayu.netlify.app)** | [CV](https://deeghayu.netlify.app/cv/Deeghayu_Adhikari_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/deeghayu-adhikari-1994051a3/) | [Email](mailto:deeghayuadhikari01@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-deeghayu.netlify.app-1F2328?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deeghayu.netlify.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+)](https://www.linkedin.com/in/deeghayu-adhikari-1994051a3/) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/DeegayuA) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_mr.drac_/) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Deeghayuadhikari) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deeghayuadhikari01@gmail.com)
+Open to interesting conversations and selected freelance projects.
 
-</div>
+## Rajarata University microgrid
 
-## About
+<img src="assets/microgrid.webp" width="100%" alt="3D model of the campus energy yard with solar panels, battery building and wind turbine, and live reading cards floating above the equipment">
 
-**Research & Development Engineer at [Alta Vision PLC](https://altavision.lk)**, where I engineer the commercial Solar SCADA and mini-grid management platform running across utility-scale solar farms, plus the internal tooling and AI-assisted systems around it.
+**Live at the plant.** One control screen for solar, batteries, a wind turbine, the grid and a diesel generator on a working campus. It talks to a Siemens PLC over S7 and to nine three-phase meters over MQTT, and draws the plant as a live diagram and a 3D campus. A switching command needs the right role, a PIN and a confirmation, and wherever the plant can report the new position, only that report counts as done.
 
-**Visiting Lecturer** at Gampaha Wickramarachchi University of Indigenous Medicine, teaching Web Application Development, Mobile App Development and Artificial Intelligence.
+### The AI energy manager inside it
 
-Reading for a **Master of Data Science & AI** at the University of Moratuwa and a **Master of Information Technology** at the University of Kelaniya. Background in physics and electronics, so I am equally at home writing ESP32 firmware, training a YOLO model, or shipping a Next.js app.
+<img src="assets/energy-manager.webp" width="100%" alt="AI energy manager screen with solar and load for the day, the forecast after now, and shaded bands for the likely range">
 
-## Now
+**Live, advice only.** Every 15 minutes it forecasts solar and load for the next 48 hours with a likely range, weighs possible power cuts, and plans the next six hours with a stochastic mixed-integer solver (HiGHS). Each plan is signed, and operators see the reason for each step.
 
-- 🔭 **Building** [LogPup](https://github.com/DeegayuA/LogPup) (engineering-ops HQ with bilingual AI meeting intelligence), [PPE Guard](https://github.com/DeegayuA/PPE-demo) (on-device safety-gear compliance with YOLO26) and [CV-Count](https://github.com/DeegayuA/CV-Count) (YOLO + ByteTrack people counter)
-- 💬 **Ask me about** Next.js App Router, Ultralytics YOLO, ESP32 firmware, OPC UA and SCADA integrations
+It switches nothing yet, on purpose. A LightGBM model is trained every night, but it may only be used once it beats the simpler forecast, and so far it has not.
 
-## Tech stack
+## IESL digital platform
 
-<div align="center">
+<img src="assets/iesl.webp" width="100%" alt="Diagram of the plan: a website, mobile apps and a member information system above one shared backend that holds identity, services and records">
 
-**Web**
+**In progress.** I am tech lead for the new website, mobile apps and Member Information System of the Institution of Engineers Sri Lanka, the country's professional body for engineers. Three products, one member behind all of them.
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,php,firebase,vercel,netlify&perline=10" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, PHP, Firebase, Vercel, Netlify" />
+A website prototype runs today. For the member system the team started with the work itself: how the institution's departments do things now, written down for IESL to correct before any screen is designed.
 
-**AI / ML and embedded**
+## More of what I lead
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,cpp,arduino,raspberrypi,kotlin,java&perline=10" alt="Python, TensorFlow, PyTorch, OpenCV, scikit-learn, C++, Arduino, Raspberry Pi, Kotlin, Java" />
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://deeghayu.netlify.app/work/ppe-safety-platform"><img src="assets/camera-safety.webp" width="100%" alt="Workers in a photo outlined by the software, each with the protective equipment it found"></a>
+      <h3>PPE and camera safety platform</h3>
+      <p>Watches the cameras a site already has, follows each person and checks the protective equipment their zone needs. One offline server, no cloud, and one base for several products: 14 apps today. The first version, for a battery maker overseas, is built; the acceptance test is next.</p>
+      <p><a href="https://deeghayu.netlify.app/work/ppe-safety-platform">Walkthrough</a> | <a href="https://sgx-ppe.netlify.app/">Demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/coconut-counting.webp" width="100%" alt="Conveyor counting screen with boxes around items and a count line, sample data">
+      <h3>Coconut counting on live conveyors</h3>
+      <p>Live at a Sri Lankan coconut exporter since December 2026. Counts each coconut once and shows the batch on the operator's touchscreen over Modbus TCP. On two recorded clips: 153 of 155 and 854 of 857. A second line with conveyor control is in planning.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/nn-auto-car.webp" width="100%" alt="Driving simulator: a blue car with five distance beams on a real Sri Lankan road map">
+      <h3>NN-Auto-Car, master's capstone</h3>
+      <p>Completed December 2026. A small network evolves its own driving on 231 km of real Sri Lankan road map. Plain JavaScript, no ML framework, no game engine. Tested against seven other drivers on 40 unseen starts.</p>
+      <p><a href="https://auto-car-demo.netlify.app/">Demo</a> | <a href="https://github.com/DeegayuA/NN-Auto-Car_simulator">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://deeghayu.netlify.app/work/fleet-flow"><img src="assets/fleet-flow.webp" width="100%" alt="3D view of a truck yard with loading bays, demo data"></a>
+      <h3>Fleet Flow</h3>
+      <p>Live. Shows a high-volume consumer goods site which truck is at which loading bay, and how long each bay stands empty. Cameras at ten bays read a code on each truck; the platform turns the reads into a live board and reports. I led it as architect and project manager, site work included: cameras, network, on-site server and remote access.</p>
+      <p><a href="https://deeghayu.netlify.app/work/fleet-flow">Walkthrough</a></p>
+    </td>
+  </tr>
+</table>
 
-**Data and tools**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,docker,vscode,figma,latex,linux&perline=10" alt="PostgreSQL, MySQL, SQLite, Git, GitHub, Docker, VS Code, Figma, LaTeX, Linux" />
-
-<sub>Also: OPC UA · Ultralytics YOLO · ByteTrack · Drizzle ORM · Neon · Auth.js · Google Gemini API · shadcn/ui · Motion · ESP32</sub>
-
-</div>
-
-## Featured work
-
-| Project | What it is | Links |
+| Also in my care | What it does | State |
 | --- | --- | --- |
-| **LogPup** | Engineering-ops HQ: team capacity radar with burnout thresholds, kanban sprint boards, app portfolio, and AI meeting intelligence with English + Sinhala transcription. Role-gated Server Actions, encrypted per-user keys, ⌘K command palette.<br><sub>Next.js 16 · React 19 · Drizzle · Neon · Auth.js · Gemini</sub> | [Live](https://log-pup.vercel.app)<br>[Code](https://github.com/DeegayuA/LogPup) |
-| **Solar SCADA & Mini-Grid Platform** | Alta Vision's commercial SCADA, deployed across multiple utility-scale solar farms and mini-grids: real-time inverter telemetry, weather-station IoT, AI-assisted configuration, offline-first at the grid edge.<br><sub>Next.js · TypeScript · OPC UA · GoodWe SEC3000</sub> | [Demo](https://av-scada-demo.netlify.app/) |
-| **PPE Guard** | Per-person safety-gear verdicts from a photo, video or live camera. Runs fully on-device with YOLO26, seven gear types, temporal smoothing, SQLite history. Web app + CLI + HTTP API.<br><sub>Python · Ultralytics · SQLite</sub> | [Code](https://github.com/DeegayuA/PPE-demo) |
-| **CV-Count** | Interactive people counter with YOLO + ByteTrack. Draw lines and zones on a preview, switch YOLOv11/YOLO26 on the fly, auto-detects CUDA and Apple Silicon.<br><sub>Python · YOLO · ByteTrack</sub> | [Code](https://github.com/DeegayuA/CV-Count) |
-| **LifeSight** | AI vision assistant for visually and hearing-impaired users: OCR, voice-first interaction, WCAG 2.2 compliant, browser-first.<br><sub>React · Next.js · Cloud Vision · Web Speech API</sub> | [Live](https://lifesight.vercel.app/web)<br>[Code](https://github.com/DeegayuA/lifesight2) |
-| **NN-Auto-Car** | Neuroevolutionary driving simulator from first principles: hand-written MLP, genetic algorithm, kinematics and ray-cast sensors on real OpenStreetMap roads. No ML framework, no game engine. MSc capstone.<br><sub>JavaScript · OpenStreetMap</sub> | [Report](https://github.com/DeegayuA/NN-Auto-Car_simulator/blob/main/reports/final_report_new_ieee.pdf)<br>[Code](https://github.com/DeegayuA/NN-Auto-Car_simulator) |
-| **AmpereArc Production Floor** | Factory management for BESS battery manufacturing: workflow automation, procurement and GRN, QC gates, traceability and real-time factory analytics.<br><sub>Next.js · TypeScript · Tailwind</sub> | [Live](https://production.amperearc.com/) |
-| **GreenWing** | Quadcopter-based intelligent irrigation: drone imaging, ML, weather inputs and ESP32 valve firmware. Undergraduate research project.<br><sub>IoT · ML · Image processing · ESP32</sub> | [Code](https://github.com/DeegayuA/GreenWing) |
+| Oversight | Award-winning energy platform built by the Syntax Genie engineering team since 2022; I have led it since October 2026 | In progress |
+| EV charger load balancing | An MQTT energy meter tells simple OCPP chargers how much power is left | Research |
+| Solar sales and service | Leads, quotations, field service and finance; one deployment for Sri Lanka and the UK | [Live](https://solar.altavision.lk) |
+| ProjectHub | Tender projects and payments; whoever starts a payment cannot confirm it | [Live](https://power.altavision.lk) |
+| Workforce attendance | Attendance and leave for several organisations from one deployment, each with its own data | [Live](https://attendance.altavision.lk) |
+| Energy meter dashboard | Electricity use for homes and apartments over MQTT, at close to no running cost | Working |
+| AmpereArc website | Catalogue, serial check, partner API and 3D-print quotes worked out in the browser | [Live](https://amperearc.com) |
+| [LogPup](https://deeghayu.netlify.app/work/logpup) | My own tool for running my team: workload, sprints, meeting notes in English and Sinhala | [Live](https://log-pup.vercel.app/), [code](https://github.com/DeegayuA/LogPup) |
 
-<sub>More: [SnapLearn](https://github.com/DeegayuA/SnapLearn) (Android assignment solver with Gemini + ML Kit) · [Hospital Asset Management](https://github.com/DeegayuA/asset-management-system) (zero-database Next.js) · [Queue Management for IDH](https://github.com/DeegayuA/idh) · [anemia-ai](https://github.com/DeegayuA/anemia-ai) (uncertainty-aware deep learning for non-invasive anaemia screening, MSc) · [MoodCheer](https://deegayua.github.io/Flowers/) · [all repositories](https://github.com/DeegayuA?tab=repositories)</sub>
+## Calls I would make again
 
-## Experience
+- **Show nothing before showing something wrong.** On the microgrid, a lost reading appears as missing. It never becomes a zero, and controls lock when data is old.
+- **Make the AI earn its place.** The trained forecast has to beat a plain statistical one on most days before it goes live. It has not yet, so operators see the plain one.
+- **Keep people on the switch.** The energy manager plans, 17 checks stand in front of every proposed switch, and the write path stays locked in code until there is evidence to open it.
+- **One base, many products.** PPE checks and coconut counting share the same cameras, detection, events and updates, and Fleet Flow is moving onto them. Each product keeps its own rules and screens.
+- **One server on site before any cloud.** Counting, safety checks and plant control keep working when the internet does not, and there is no monthly bill for video.
+- **Say when the simple answer wins.** My capstone's evolved driver scored no better than a well-tuned rule-based one. The report says so.
 
-| Period | Role | Organisation |
+## How I work
+
+- **AI agents write, evidence decides.** I set the specification, the acceptance test and the review. My own Claude Code skill gives each task to the cheapest model that can do it, pauses before usage limits and accepts nothing without proof.
+- **Mini PCs that never sleep.** A tool I built prepares small Linux machines over SSH and keeps a session running for each project, so long jobs finish overnight.
+- **Uptime on a budget.** Offline first, helper servers that can share the cameras, a local language model on the same box, and an error page that tells people in plain words what happened.
+- **Hands on the hardware.** Home automation with Home Assistant, CCTV installation and network set-up at more than ten sites, including a hospital. It keeps the software honest.
+- **Play at home, too.** My hobby projects are a home server cluster and open-source AI agents such as Hermes Agent and OpenClaw. Hermes runs all day on one of my mini PCs.
+- **Teach it forward.** Visiting lecturer in web, mobile and AI until October 2026, teaching assistant before that, and mentor to interns now.
+
+## From the field up
+
+| Layer | What I use |
+| --- | --- |
+| Field | Siemens S7, MQTT, Modbus TCP and RTU, OPC UA, OCPP 1.6J, RTSP and ONVIF cameras, ESP32 |
+| Servers and network | Linux, Windows, Docker, Caddy, mutual TLS, SSH, VPN, on-site servers with cloud where it pays |
+| AI | ONNX Runtime, PyTorch, D-FINE, YOLO, ByteTrack, LightGBM, HiGHS, llama.cpp |
+| Data | PostgreSQL, TimescaleDB, InfluxDB, Redis, SQLite, Firebase |
+| Apps | TypeScript, Next.js, React, Node.js, Bun, Python, FastAPI, Three.js |
+
+## Background
+
+| When | What | Where |
 | --- | --- | --- |
-| Sep 2025 – present | Visiting Lecturer | Gampaha Wickramarachchi University of Indigenous Medicine |
-| Apr 2025 – present | Research & Development Engineer | Alta Vision PLC |
-| Jul 2024 – Mar 2025 | Graduate Teaching Assistant | Dept. of Physics & Electronics, University of Kelaniya |
-| May 2024 – Mar 2025 | Voluntary Research Assistant | Electronics Design & Innovation Centre (EDIC), University of Kelaniya |
-| Dec 2023 – Nov 2024 | Electronics Lead | Project E-WASTE, University of Kelaniya |
+| Apr 2025 to now | Research and Development Engineer, tech lead | Alta Vision PLC |
+| Sep 2025 to Oct 2026 | Visiting Lecturer: web, mobile and AI | Gampaha Wickramarachchi University of Indigenous Medicine |
+| Jul 2024 to Mar 2025 | Graduate Teaching Assistant | Physics and Electronics, University of Kelaniya |
+| Apr 2025 to now | Master of Data Science & AI, capstone finished | University of Moratuwa |
+| Aug 2024 to Nov 2025 | Master of Information Technology, graduated | University of Kelaniya |
+| 2021 to 2024 | BSc in Physical Science: computing, electronics, physics | University of Kelaniya |
 
-## Education
+<details>
+<summary><b>Competitions, conference abstracts and certifications</b></summary>
 
-| Period | Degree | Institution |
-| --- | --- | --- |
-| 2025 – present | Master of Data Science & AI | Dept. of Computer Science & Engineering, University of Moratuwa |
-| 2024 – present | Master of Information Technology | Dept. of Industrial Management, University of Kelaniya |
-| 2021 – 2024 | BSc in Physical Science (Computer Studies, Electronics, Physics) | University of Kelaniya |
+### Competitions
 
-## Certifications
+- Second Runner-Up, Sky of Icarus custom-drone competition, by IESL (Institution of Engineers Sri Lanka)
+- Merit, Open Day Robotic Competition, by NERDC (National Engineering Research and Development Centre)
+- Participant, Robot Battles, by Uva Wellassa University
 
-- **NVIDIA** · [Fundamentals of Deep Learning](https://learn.nvidia.com/certificates?id=1tO0Ys3ITkGJkXM3sgBKrQ) (2025) · [Fundamentals of Accelerated Data Science](https://learn.nvidia.com/certificates?id=P7Hq1rEUS6OwvnVGGaNDow) (2025)
-- **AWS Academy** · Machine Learning for Natural Language Processing (2025) · Generative AI Foundations (2025) · Data Engineering (2025)
-- **freeCodeCamp** · [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/certification/deeghayu_adhikari/javascript-algorithms-and-data-structures-v8) (2024) · [Machine Learning with Python](https://www.freecodecamp.org/certification/deeghayu_adhikari/machine-learning-with-python-v7) (2023) · [Responsive Web Design](https://www.freecodecamp.org/certification/deeghayu_adhikari/responsive-web-design) (2023)
+### Conference abstracts ([Google Scholar](https://scholar.google.com/citations?user=O4WlC5IAAAAJ))
 
-## Publications and research
+- **Autonomous quadcopter-based intelligent irrigation system for enhancing crop care.** Vimansa, Adhikari, Rathnayaka, Dilshan, Attanayake et al. ICAPS 2024, University of Kelaniya.
+- **A cost-effective and adaptable queue management system to increase efficiency in patient queue management.** Adhikari, Gunarathna, Bandara, Gunawardana et al. ICAPS 2024, University of Kelaniya.
+- **Wireless pager system for enhancing emergency communication in hospital environment.** Gunarathna, Adhikari, Bandara, Gunawardana et al. ICAPS 2024, University of Kelaniya.
 
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=O4WlC5IAAAAJ)
+### Certifications
 
-- **Autonomous quadcopter-based intelligent irrigation system for enhancing crop care** · Vimansa, Adhikari, Rathnayaka, Dilshan, Attanayake et al. · Faculty of Science, University of Kelaniya, 2024 · [code](https://github.com/DeegayuA/GreenWing)
-- **A cost-effective and adaptable queue management system to increase efficiency in patient queue management** · Adhikari, Gunarathna, Bandara, Gunawardana et al. · Faculty of Science, University of Kelaniya, 2024 · [code](https://github.com/DeegayuA/idh)
-- **Wireless pager system for enhancing emergency communication in hospital environment** · Gunarathna, Adhikari, Bandara, Gunawardana et al. · Faculty of Science, University of Kelaniya, 2024
+- **NVIDIA:** [Fundamentals of Deep Learning](https://learn.nvidia.com/certificates?id=1tO0Ys3ITkGJkXM3sgBKrQ) (2025), [Fundamentals of Accelerated Data Science](https://learn.nvidia.com/certificates?id=P7Hq1rEUS6OwvnVGGaNDow) (2025)
+- **AWS Academy:** Machine Learning for Natural Language Processing (2025), Generative AI Foundations (2025), Data Engineering (2025)
+- **freeCodeCamp:** [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/certification/deeghayu_adhikari/javascript-algorithms-and-data-structures-v8) (2024), [Machine Learning with Python](https://www.freecodecamp.org/certification/deeghayu_adhikari/machine-learning-with-python-v7) (2023), [Responsive Web Design](https://www.freecodecamp.org/certification/deeghayu_adhikari/responsive-web-design) (2023)
 
-## Achievements
+</details>
 
-- 🥉 Second Runner-Up · Sky of Icarus custom-drone competition
-- 🏅 Merit · Open Day Robotic Competition
-- 🤖 Participant · UWU Robot Battles
+Smaller and older work: [PPE Guard](https://github.com/DeegayuA/PPE-demo) (one-command PPE detection prototype), [SnapLearn](https://github.com/DeegayuA/SnapLearn) (Android assignment helper), [hospital asset management](https://github.com/DeegayuA/asset-management-system), GreenWing (drone-assisted irrigation) and a patient queue system.
 
-## GitHub activity
-
-<div align="center">
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DeegayuA&theme=tokyonight">
-  <img alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DeegayuA&theme=default">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=DeegayuA&theme=tokyonight&hide_border=true">
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=DeegayuA&theme=default&hide_border=true">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DeegayuA&theme=tokyonight">
-  <img alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DeegayuA&theme=default">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DeegayuA&theme=tokyonight">
-  <img alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DeegayuA&theme=default">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeegayuA/DeegayuA/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/DeegayuA/DeegayuA/output/github-contribution-grid-snake.svg">
-</picture>
-</p>
-
-</div>
-
-## Support
-
-If something here helped you:
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/deeghayu)
+Screens marked sample or demo data do not show a client's figures. If something here helped you, you can [buy me a coffee](https://buymeacoffee.com/deeghayu).
