@@ -12,7 +12,7 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 
-W, H = 1280, 452
+W, H = 1280, 366
 BUS_X, BUS_END, BUS_Y = 48, 806, 214
 
 THEMES = {
@@ -117,12 +117,6 @@ def draw(t):
     stroke(f"M{lx-8} {ly-9} V{ly-16} a8 8 0 0 1 16 0 V{ly-9}", t["yellow"], 3.5)
     add(text(lx, ly + 38, "advice only,", 16, soft, "middle"))
     add(text(lx, ly + 57, "people switch", 16, soft, "middle"))
-
-    # Title block, as on an engineering drawing
-    add(f'<path d="M{BUS_X} 382 H{px+pw} V440 H{BUS_X} Z M452 382 V440 M{px} 382 V440" fill="none" stroke="{line}" stroke-width="2"/>')
-    add(text(BUS_X + 20, 420, "Deeghayu Adhikari", 27, ink))
-    add(text(472, 420, "AI + industrial IoT tech lead", 27, ink))
-    add(text(px + 20, 418, "From the PLC to the screen", 22, soft))
 
     css = (
         ".flow{animation:f 1.6s linear infinite}.read{animation:r 1.4s linear infinite}.spin{animation:s 7s linear infinite}"
