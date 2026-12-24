@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <img src="assets/typing-light.svg" alt="AI + Industrial IoT Tech Lead. R&amp;D Engineer @ Alta Vision PLC. Full-stack + AI/ML + Embedded IoT. From silicon to interface.">
+  <img src="assets/typing-light.svg" alt="AI + Industrial IoT Engineer. R&amp;D at Alta Vision PLC. Full-stack + AI/ML + Embedded IoT. From silicon to interface.">
 </picture>
 
 # Deeghayu Suwahas Adhikari
@@ -603,8 +603,8 @@ A chance meeting at a railway station in Sri Lanka.<br>
 
 ## How I work
 
-- **AI writes a lot of the code. I decide what ships.** I write the specification and the acceptance tests, and nothing goes in without proof that it works. I also made a [set of instructions](https://deeghayu.netlify.app/work/ai-dev-toolkit) for Claude Code, an AI program that writes code. It gives each task to the cheapest model that can do it well.
-- **Mini PCs take the night shift.** My laptop can be closed while small Linux computers carry on with the AI coding work for each project. Long jobs finish while I sleep.
+- **Built quickly, checked twice, decided by a person.** Before anything is built I write down what it must do and which tests it has to pass. AI tools write much of the code, which makes the work faster. Then the tests run, a second AI model looks for mistakes, and I decide what goes in. I made my own [set of rules](https://deeghayu.netlify.app/work/ai-dev-toolkit) for this. It gives each task to the cheapest model that can do it well.
+- **Long jobs finish while I sleep.** Small Linux computers carry on with the AI coding work for each project when my laptop is closed.
 - **I think about cost and downtime from the start.** The energy meter dashboard uses cloud services that cost money only when they are used. Systems at a plant keep working on the day the internet fails, and visitors from outside get a page that explains in plain words what happened.
 - **I like the hands-on part.** Software on a site only works if the cameras and the network do, so I set those up too.
 - **My hobby looks like my job.** At home I run a [small server cluster](https://deeghayu.netlify.app/work/home-server-cluster) and play with AI agents such as Hermes Agent and OpenClaw. I also build things with ESP32 boards and other IoT parts, from robots to smart lights.
@@ -619,10 +619,10 @@ A chance meeting at a railway station in Sri Lanka.<br>
 | Jul 2024 to Mar 2025 | Graduate Teaching Assistant | Physics and Electronics, University of Kelaniya |
 | Apr 2025 to now | Master of Data Science & AI: all modules done, waiting for the final results, GPA so far 3.95 of 4 | University of Moratuwa |
 | Aug 2024 to Nov 2025 | Master of Information Technology: graduated, GPA 3.7 of 4 | University of Kelaniya |
-| 2021 to 2024 | BSc in Physical Science: computing, electronics, physics | University of Kelaniya |
+| 2021 to 2024 | BSc in Physical Science: computer studies, electronics, physics | University of Kelaniya |
 
 <details>
-<summary><b>Competitions, conference abstracts and certifications</b></summary>
+<summary><b>Competitions, publications and certifications</b></summary>
 
 ### Competitions
 
@@ -630,11 +630,13 @@ A chance meeting at a railway station in Sri Lanka.<br>
 - Merit, Open Day Robotic Competition, by NERDC (the National Engineering Research and Development Centre), 2018, at district level
 - Participant, Robot Battles, by Uva Wellassa University, 2024
 
-### Conference abstracts ([Google Scholar](https://scholar.google.com/citations?user=O4WlC5IAAAAJ))
+### Publications ([Google Scholar](https://scholar.google.com/citations?user=O4WlC5IAAAAJ))
 
-- **Autonomous quadcopter-based intelligent irrigation system for enhancing crop care.** Vimansa, Adhikari, Rathnayaka, Dilshan, Attanayake et al. ICAPS 2024, University of Kelaniya.
-- **A cost-effective and adaptable queue management system to increase efficiency in patient queue management.** Adhikari, Gunarathna, Bandara, Gunawardana et al. ICAPS 2024, University of Kelaniya.
-- **Wireless pager system for enhancing emergency communication in hospital environment.** Gunarathna, Adhikari, Bandara, Gunawardana et al. ICAPS 2024, University of Kelaniya.
+Three abstracts at the International Conference on Applied and Pure Sciences (ICAPS) 2024, University of Kelaniya.
+
+- SO-09, first author: **A cost-effective and adaptable queue management system to increase efficiency in patient queue management.** Adhikari, Gunarathna, Bandara, Gunawardana et al.
+- MO-37: **Autonomous quadcopter-based intelligent irrigation system for enhancing crop care.** Vimansa, Adhikari, Rathnayaka, Dilshan, Attanayake et al.
+- MP-14: **Wireless pager system for enhancing emergency communication in hospital environment.** Gunarathna, Adhikari, Bandara, Gunawardana et al.
 
 ### Certifications
 
