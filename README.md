@@ -614,7 +614,7 @@ A chance meeting at a railway station in Sri Lanka.<br>
 
 | When | What | Where |
 | --- | --- | --- |
-| Apr 2025 to now | Research and Development Engineer | Alta Vision PLC |
+| Mar 2025 to now | Research and Development Engineer | Alta Vision PLC |
 | Sep 2025 to Oct 2026 | Visiting Lecturer: web, mobile and AI | Gampaha Wickramarachchi University of Indigenous Medicine |
 | Jul 2024 to Mar 2025 | Graduate Teaching Assistant | Physics and Electronics, University of Kelaniya |
 | Apr 2025 to now | Master of Data Science & AI: all modules done, waiting for the final results, GPA so far 3.95 of 4 | University of Moratuwa |
