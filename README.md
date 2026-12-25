@@ -378,6 +378,19 @@ Purchasing, stock and quality checks for a factory that builds battery storage.<
 ## Tools and hobbies
 
 <table>
+<tr><td width="900"><b>TV Home</b> · Open source, beta<br>
+My first open-source project: a calm home screen for Android TVs, and light behind the TV that follows the picture.<br>
+<a href="https://github.com/DeegayuA/tv-home"><kbd>&nbsp;Source code&nbsp;</kbd></a> <a href="https://github.com/DeegayuA/tv-home/releases"><kbd>&nbsp;Download&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/tv-home"><kbd>&nbsp;Full story&nbsp;</kbd></a>
+<details>
+<summary><kbd>&nbsp;View more&nbsp;</kbd> 3 pictures, how it works</summary>
+<br>
+<p><b>The problem.</b> The home screen of a new TV is often slow and full of advertisements. Light that follows the picture usually needs a box on the HDMI cable, a computer or a camera.</p>
+<p><b>How it works.</b> The app runs on the TV itself. It shows a few large tiles, and it works out a colour for each of the 257 LEDs behind my TV, up to 60 times a second. For YouTube and for my own films it looks a little ahead, so the light changes with the scene. Copy-protected apps such as Netflix cannot be read, and there the lights move with the sound.</p>
+<p><b>My part.</b> I decide what it does, test it at home and publish it. AI coding tools wrote much of the code under my direction, and the launcher underneath comes from <a href="https://github.com/Gathin23/cleanyourtv">CleanYourTV</a>. It is tested on one TV so far, so reports from other TVs help most.</p>
+<p><sub><b>Built with:</b> Java · Android TV · WLED · ESP32 · UDP · GitHub Actions</sub></p>
+<p><img src="assets/gallery/tv-home-lights.webp" width="600" alt="A TV on a wall shows a turning wheel of colours, and the light on the wall turns with it"><br><sub>Filmed with a phone. The light on the wall comes from the strip behind the TV.</sub></p>
+<p><a href="assets/gallery/tv-home.webp"><img src="assets/gallery/tv-home.webp" width="49%" alt="Home screen on a TV with the time, a blurred film picture and a row of large tiles"></a> <a href="assets/gallery/tv-home-lights-page.webp"><img src="assets/gallery/tv-home-lights-page.webp" width="49%" alt="Settings page with a drawn TV that has coloured light around it"></a><br><sub>Left: The home screen. Film artwork is blurred, because it belongs to others. Right: The page for the lights.</sub></p>
+</details></td></tr>
 <tr><td width="900"><b>LogPup</b> · Live<br>
 The tool I made to run my own team: workload, sprints, and meeting notes in English and Sinhala.<br>
 <a href="https://log-pup.vercel.app/"><kbd>&nbsp;Live site, sign-in needed&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/work/logpup"><kbd>&nbsp;Full story&nbsp;</kbd></a> <a href="https://deeghayu.netlify.app/#contact"><kbd>&nbsp;Ask me about it&nbsp;</kbd></a>
